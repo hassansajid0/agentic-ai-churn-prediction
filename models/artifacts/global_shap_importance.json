@@ -1,0 +1,102 @@
+[
+  {
+    "feature": "log_tenure",
+    "mean_abs_shap": 0.5787540411092689
+  },
+  {
+    "feature": "is_month_to_month",
+    "mean_abs_shap": 0.4817931672203787
+  },
+  {
+    "feature": "Contract_Month-to-month",
+    "mean_abs_shap": 0.46807662827989077
+  },
+  {
+    "feature": "risk_combo_no_support_mtm",
+    "mean_abs_shap": 0.448724172696277
+  },
+  {
+    "feature": "OnlineBackup_No",
+    "mean_abs_shap": 0.39563838955319386
+  },
+  {
+    "feature": "InternetService_Fiber optic",
+    "mean_abs_shap": 0.35205586328827504
+  },
+  {
+    "feature": "no_online_security",
+    "mean_abs_shap": 0.3329413024373282
+  },
+  {
+    "feature": "risk_combo_mtm_low_tenure",
+    "mean_abs_shap": 0.33192745133583684
+  },
+  {
+    "feature": "tenure_bin_0_6",
+    "mean_abs_shap": 0.31859064114704
+  },
+  {
+    "feature": "tenure",
+    "mean_abs_shap": 0.2965596587563445
+  },
+  {
+    "feature": "risk_combo_fiber_high_charge",
+    "mean_abs_shap": 0.2772930135995009
+  },
+  {
+    "feature": "Contract_Two year",
+    "mean_abs_shap": 0.2645878985182752
+  },
+  {
+    "feature": "StreamingMovies_Yes",
+    "mean_abs_shap": 0.25849134241604116
+  },
+  {
+    "feature": "OnlineSecurity_No",
+    "mean_abs_shap": 0.25024284755256965
+  },
+  {
+    "feature": "risk_combo_elec_mtm",
+    "mean_abs_shap": 0.24693006308072546
+  },
+  {
+    "feature": "paperless",
+    "mean_abs_shap": 0.24641099813937734
+  },
+  {
+    "feature": "fiber",
+    "mean_abs_shap": 0.24538418858148658
+  },
+  {
+    "feature": "is_two_year",
+    "mean_abs_shap": 0.2386994053171233
+  },
+  {
+    "feature": "electronic_check",
+    "mean_abs_shap": 0.2235386008057602
+  },
+  {
+    "feature": "avg_monthly_from_total",
+    "mean_abs_shap": 0.21736555531711596
+  },
+  {
+    "feature": "TechSupport_No",
+    "mean_abs_shap": 0.21463389372100133
+  },
+  {
+    "feature": "charge_diff",
+    "mean_abs_shap": 0.20955671984193158
+  },
+  {
+    "feature": "PaperlessBilling_Yes",
+    "mean_abs_shap": 0.20845328308471037
+  },
+  {
+    "feature": "tenure_bin_49_plus",
+    "mean_abs_shap": 0.2067233530966504
+  },
+  {
+    "feature": "log_monthly",
+    "mean_abs_shap": 0.19854887737176097
+  }
+]

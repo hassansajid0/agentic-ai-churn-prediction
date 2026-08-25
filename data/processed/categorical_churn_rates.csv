@@ -1,0 +1,25 @@
+feature,level,n,churn_rate_pct
+Contract,Month-to-month,3875,42.71
+Contract,One year,1473,11.27
+Contract,Two year,1695,2.83
+Dependents,No,4933,31.28
+Dependents,Yes,2110,15.45
+InternetService,Fiber optic,3096,41.89
+InternetService,DSL,2421,18.96
+InternetService,No,1526,7.4
+OnlineSecurity,No,3498,41.77
+OnlineSecurity,Yes,2019,14.61
+OnlineSecurity,No internet service,1526,7.4
+PaperlessBilling,Yes,4171,33.57
+PaperlessBilling,No,2872,16.33
+Partner,No,3641,32.96
+Partner,Yes,3402,19.66
+PaymentMethod,Electronic check,2365,45.29
+PaymentMethod,Mailed check,1612,19.11
+PaymentMethod,Bank transfer (automatic),1544,16.71
+PaymentMethod,Credit card (automatic),1522,15.24
+TechSupport,No,3473,41.64
+TechSupport,Yes,2044,15.17
+TechSupport,No internet service,1526,7.4
+gender,Female,3488,26.92
+gender,Male,3555,26.16

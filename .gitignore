@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+models/artifacts/*
+!models/artifacts/.gitkeep
+!models/artifacts/*.json
+
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local extracts / temp
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
